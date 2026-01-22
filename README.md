@@ -1,4 +1,5 @@
 Scholari: A Web-Based Academic Management System for Enhanced Productivity and Collaboration
+
 **Capstone Project | BS Information Technology**
 
 ## 📌 Project Overview
@@ -32,3 +33,4 @@ Data Handling: XML
 * **Real-Time Collaboration:** In-app notifications and status updates to keep students and teachers synchronized.
 
 * **Role-Based Access:** Customized permissions and views tailored specifically for either Student or Educator roles.
+
